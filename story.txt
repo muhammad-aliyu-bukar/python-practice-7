@@ -1,0 +1,4 @@
+Python is fun 
+I love coding
+
+apple banana apple orange banana apple 
